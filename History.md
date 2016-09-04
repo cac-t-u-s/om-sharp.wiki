@@ -1,0 +1,13 @@
+The OM7 project stems from multiple motivations and origins. Almost all the code is being written from scratch, but many of it with significant inspiration from the current OpenMusic sources, and therefore the indirect contributions of its successive authors and contributors.
+
+The very first lines of code were written during a visit at the [Center for New Music and Audio Technologies](http://cnmat.berkeley.edu/) and a series of talks ans workshops on OpenMusic given at UC Berkeley in 2013.
+Teaching OpenMusic put forward drawbacks in term of user interface and general usability (especially as compared to the quick progess of other popular musical environments). 
+The objective of this first prototype was to experiment with a somehow more austere, but more efficient/intuitive visual programming framework. 
+The idea was really to stick with visual Lisp programming, not yet taking into consideration any musical-specific consideration.
+
+The second stage started along with the [EFFICACe](http://repmus.ircam.fr/efficace/) research project carried out at IRCAM (2013-2017). The objective of this project was to explore the relations between computation, time and interactions in computer-aided music composition processes, with a focus on more specific topics such as dynamic time structures or the interactive control, visualisation and execution of sound synthesis and spatialization processes.
+The recent reactive framework developed in OpenMusic has been integrated as a native feature of OM7 visual programs and seamlessly runs in the visual programming environment. 
+[Jeremie Gracia](http://jeremiegarcia.fr/)'s post-doctoral project focused on interactive control of sound spatialization, and created a framework for the representation and manipulation of spatial scenes and descriptors.
+[Dimitri Bouche](http://repmus.ircam.fr/bouche) developed during his PhD a new dynamic scheduling architecture that has been implemented and integrated as the main kernel for musical rendering and computation in OM7, along with new interfaces for the temporal representation and organisation of compositional processes (a renewed conception of the OpenMusic concept of _maquette_).   
+
+In the meantime we developed new editors and architectures for the manipulation of musical objects (curves, data streams, controllers etc.) which are currently being worked out and completed with the objective to cover most of the operative realm of OpenMusic processes.
