@@ -1,4 +1,4 @@
-The o7 project stems from multiple motivations and origins. Most of the code is being written from scratch, but a significant part of it is significantly inspired, or even borrows portions from the original OpenMusic sources and basic musical functionality, therefore including the indirect contributions of its successive authors and contributors.
+The om7 project stems from multiple motivations and origins. Most of the code is being written from scratch, but a significant part of it is significantly inspired, or even borrows portions from the original OpenMusic sources and basic musical functionality, therefore including the indirect contributions of its successive authors and contributors.
 
 The initial objective was to experiment with a number of basic visual programming features and visual Lisp programming, not yet taking into consideration any musical-specific application.
 The first prototype was drafted during a short vist at the Center for New Music and Audio Technology at UC Berkeley in 2013.
